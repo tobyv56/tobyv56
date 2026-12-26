@@ -40,3 +40,17 @@ Aplicación web para la gestión de talleres, actividades y reservas.
 - Gestión de imágenes con Cloudinary.
 
 **Stack:** Python · FastAPI · PostgreSQL · Jinja2 · Bootstrap · Cloudinary
+
+
+## 🌱 Actualmente estoy reforzando
+
+- Testing en Python con pytest y mocks.
+- Arquitectura de software y principios SOLID.
+- Diseño de APIs REST.
+- Docker y herramientas de desarrollo.
+
+## 🎯 Mi objetivo
+
+Seguir creciendo como desarrollador backend, construir soluciones de calidad y aprender de otros desarrolladores.
+
+Estoy abierto a nuevas oportunidades, colaboración y feedback.
